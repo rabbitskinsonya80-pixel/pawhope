@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PawHope | Rescue fundraising demo</title><meta name="description" content="Try PawHope, a private prototype for drafting animal rescue fundraising appeals.">
+<link rel="stylesheet" href="./style.css">
+<header class="bar"><div class="wrap"><span class="brand">PawHope</span><span class="pill">Private demo</span></div></header>
+<main class="wrap">
+<section class="intro"><p class="eyebrow">FOR ANIMAL SHELTERS AND INDEPENDENT RESCUERS</p><h1>Turn a rescue’s needs into a clear fundraising appeal.</h1><p>Enter the facts you’ve confirmed. PawHope suggests a campaign category and drafts an appeal you can review.</p><p><a class="walkthrough-link" href="#walkthrough">Watch the narrated walkthrough</a></p></section>
+<div class="grid">
+<section class="card"><h2>Campaign details</h2><form id="campaign">
+<label for="animal">Animal name</label><input id="animal" name="name" maxlength="60" required placeholder="e.g. Milo">
+<label for="notes">Confirmed needs</label><textarea id="notes" name="notes" rows="3" maxlength="400" required aria-describedby="hint" placeholder="e.g. Vet examination and prescribed medicine"></textarea><small id="hint">Use fictional details for this demo. Don’t enter personal information.</small>
+<div class="money"><div><label for="goal">Fundraising goal</label><input id="goal" name="goal" type="number" min=".01" max="10000000" step=".01" inputmode="decimal" required placeholder="180"></div><div><label for="currency">Currency</label><select id="currency" name="currency"><option>MYR</option><option>CAD</option><option>USD</option></select></div></div>
+<div class="actions"><button class="primary" type="submit">Draft an appeal</button><button class="secondary" type="button" id="example">Load an example</button></div>
+</form></section>
+<section class="card result" aria-labelledby="result-title"><h2 id="result-title" tabindex="-1">Appeal preview</h2><p id="status" role="status">Your draft will appear here. Try the fictional example or enter your own.</p><p id="category" class="category" hidden></p><div id="appeal" class="appeal" hidden></div><button id="copy" class="secondary" type="button" hidden>Copy draft</button><p id="copy-status" role="status"></p></section>
+</div>
+<section class="card walkthrough" id="walkthrough" aria-labelledby="walkthrough-title">
+<h2 id="walkthrough-title">PawHope: Compassion in action</h2>
+<p>Watch the 1 minute 42 second project walkthrough, narrated by creator Sonya Rabbitskin.</p>
+<video controls playsinline preload="metadata" poster="./pawhope-walkthrough-poster.jpg" aria-label="PawHope contest walkthrough narrated by Sonya Rabbitskin">
+<source src="https://pawhope-demo.rabbitskinsonya80.chatgpt.site/pawhope-walkthrough.mp4" type="video/mp4">
+Your browser does not support video playback. <a href="https://pawhope-demo.rabbitskinsonya80.chatgpt.site/pawhope-walkthrough.mp4">Open the video file.</a>
+</video>
+<p class="walkthrough-note">The walkthrough uses fictional examples and demonstrates how PawHope drafts appeals from confirmed information.</p>
+</section>
+<details><summary>How PawHope works and what it doesn’t do</summary><p>A small English-language text classifier learns from 18 fictional examples. It can suggest veterinary care, food, or shelter supplies, and asks for clearer details when it can’t choose confidently. The draft uses your facts and fixed wording. These examples don’t measure real-world accuracy or fundraising impact.</p><p>This version does not collect donations, send appeals, or store form entries. In real use, a rescuer would review the draft and add their own verified donation page. Any donation and receipt would be handled by that provider, not PawHope.</p></details>
+</main><footer class="wrap">PawHope prototype · Fictional examples only · No payments or donations</footer><script type="module" src="./app.js"></script>
